@@ -1,6 +1,6 @@
 <h1 align="center">✨ Hey there, I'm Vishnu Priya T K 👋</h1>
 
-<h3 align="center">🚀 Pre-Final Year CSE Student</h3>
+<h3 align="center">🚀 Final Year CSE Student</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Full+Stack+Developer;MERN+Stack+Explorer;Java+Enthusiast;UI%2FUX+Designer" />
@@ -18,7 +18,7 @@
 
 💡 Passionate about building **beautiful & functional web applications**  
 🎨 Love blending **intuitive UI/UX design with clean, efficient code**  
-🎓 Pre-final Year **CSE Student @ VCET**  
+🎓 Final Year **CSE Student @ VCET**  
 ⚡ Strong in **Frontend Development**, advancing in **Backend & DSA**
 
 ---
